@@ -117,7 +117,7 @@ Per funzionare, il sistema necessita di **due terminali aperti contemporaneament
 2. **Esegui lo Script Principale**
     In questo secondo terminale, naviga fino alla cartella `script/` ed esegui il file Python:
     ```bash
-    python script/rag_foundry_chat_finale.py
+    python script/main.py
     ```
     - **La prima volta**, lo script eseguirà una lunga indicizzazione dei documenti. Sii paziente.
     - **Le volte successive**, caricherà l'indice esistente e si avvierà molto più velocemente.
