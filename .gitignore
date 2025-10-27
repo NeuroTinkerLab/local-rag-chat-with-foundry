@@ -1,0 +1,19 @@
+# Ignora l'ambiente virtuale di Python
+# Se crei una cartella 'venv' qui, verrà ignorata.
+venv/
+
+# Ignora i file di indice generati automaticamente dallo script principale.
+# Questi file non vanno condivisi perché sono specifici dei documenti locali
+# e possono essere molto pesanti.
+script/index_data/
+
+# Ignora l'intera cartella di backup, che contiene vecchi script e indici.
+script/backup/
+
+# Ignora le cache di Python che vengono create durante l'esecuzione
+__pycache__/
+*.pyc
+
+# Ignora file di configurazione di alcuni editor di codice
+.vscode/
+.idea/
